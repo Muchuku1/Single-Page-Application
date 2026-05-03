@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dictionary App</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="title-bar">
+    <h1>Dictionary</h1>
+    </header>
+    
+    <form id="searchForm">
+      <input type="text" id="wordInput" placeholder="Enter a word..." required>
+      <button type="submit">Search</button>
+    </form>
+
+    
+
+    <div id="result"></div>
+    <div id="error" class="hidden"></div>
+
+    
+
+    <h3>Saved Words</h3>
+    <ul id="savedWords"></ul>
+  </div>
+
+  <script src="src/script.js"></script>
+</body>
+</html>
