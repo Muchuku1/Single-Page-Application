@@ -1,7 +1,11 @@
 How the Single Page Application works
 
-This is a Single Page Application that sends a request to the Dictionary API and gets the definition of the word serched for.
+This is a Single Page Application that sends a request to the Dictionary API and gets the definition of the word serched for. The link to the deployed app is attached below:
 
+https://muchuku1.github.io/Single-Page-Application/
+
+
+User Instructions
 1. The user enters a word in the search bar.
 2. The app sends a request to the Dictionary API:
    
